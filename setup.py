@@ -17,7 +17,7 @@ __license__ = "MIT"
 
 __requires__ = [
     "setuptools>=38.3",
-    "jinja2>=2.11.3",
+    "jinja2>=3.1.6",
     "simplejson"
 ]
 
@@ -79,6 +79,7 @@ setup(
     packages=find_packages(exclude=("test",)),
     keywords=__keywords__,
     install_requires=__requires__,
+    python_requires=">=3.7",
     zip_safe=False,
     include_package_data=True,
     classifiers=[
@@ -88,7 +89,6 @@ setup(
         "License :: OSI Approved :: MIT License",
         "Operating System :: OS Independent",
         "Programming Language :: Python",
-        "Programming Language :: Python :: 3.6",
         "Programming Language :: Python :: 3.7",
         "Programming Language :: Python :: 3.8",
         "Programming Language :: Python :: 3.9",
